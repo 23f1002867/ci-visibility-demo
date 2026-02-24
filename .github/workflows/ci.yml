@@ -1,0 +1,20 @@
+name: Simple CI
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 23f1002867@ds.study.iitm.ac.in - Run simple test
+        run: |
+          echo "CI is running successfully!"
+          echo "Workflow completed."
